@@ -2,6 +2,7 @@
 
 Maps the places in Robert Caro's *The Power Broker*: spaCy NER → GeoNames fuzzy geocoding → OpenStreetMap shapes in ArcGIS Pro.
 
+**[See the interactive map here.](https://prattsavi.maps.arcgis.com/apps/instant/slider/index.html?appid=b08917ad92c24b948a160b75807c82db)**
 ## Overview
 
 The pipeline runs in three notebooks:
