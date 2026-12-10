@@ -20,6 +20,13 @@ This folder describes the data behind *Mapping the Power Broker*: the sources, t
 - **License:** © OpenStreetMap contributors, ODbL. Attribution required.
 - **Not included:** The `.gpkg` files are too large for GitHub. Download them from the link above.
 
+### 4. The Power Broker text file
+- **What:** The text file of The Power Broker
+- **Used in:** Notebook 1 (processed using spaCy) 
+- **Source:** Reach out to author for further information. 
+
+
+
 ## Files the pipeline creates
 
 | File | Made by | What it holds |
