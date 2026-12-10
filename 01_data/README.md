@@ -10,6 +10,7 @@ This folder describes the data behind *Mapping the Power Broker*: the sources, t
 - **Used in:** Notebooks 1 and 2 (the gazetteer is cleaned, then names are fuzzy-matched to it).
 - **Source:** https://www.geonames.org/ (file: `US.zip`, downloaded `9/29/2026`)
 - **License:** CC BY 4.0. Attribution required.
+- Not included: The files are too large for GitHub. Download them from the link above.
 
 ### 3. OpenStreetMap via Geofabrik (shapes)
 - **What:** Named roads, railways, waterways and areas, from the Geofabrik state extracts (free-layer GeoPackages, `.gpkg`).
