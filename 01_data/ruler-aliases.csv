@@ -1,0 +1,182 @@
+alias,canonical,label,state
+Gotham,New York City,GPE,NY
+New York City,New York City,GPE,NY
+The City of New York,New York City,GPE,NY
+Big Apple,New York City,GPE,NY
+City of New York,New York City,GPE,NY
+The Empire State,New York State,GPE,NY
+State of New York,New York State,GPE,NY
+New York State,New York State,GPE,NY
+US,United States,GPE,
+The United States of America,United States,GPE,
+America,United States,GPE,
+United States,United States,GPE,
+America's,United States,GPE,
+U.S.,United States,GPE,
+United States',United States,GPE,
+The United States,United States,GPE,
+U.S,United States,GPE,
+Manhattan,Manhattan,GPE,NY
+South Manhattan,Manhattan,GPE,NY
+Manhattan Borough,Manhattan,GPE,NY
+North Manhattan,Manhattan,GPE,NY
+Manhattan Island,Manhattan,GPE,NY
+East Manhattan,Manhattan,GPE,NY
+South Brooklyn,Brooklyn,GPE,NY
+Central Brooklyn,Brooklyn,GPE,NY
+North Brooklyn,Brooklyn,GPE,NY
+Brooklyn,Brooklyn,GPE,NY
+Staten Island,Staten Island,GPE,NY
+North Queens,Queens,GPE,NY
+Central Queens,Queens,GPE,NY
+Queens,Queens,GPE,NY
+East Queens,Queens,GPE,NY
+Bronx,Bronx,GPE,NY
+North Bronx,Bronx,GPE,NY
+South Bronx,Bronx,GPE,NY
+Long Island City,Long Island City,GPE,NY
+Nassau County,Nassau County,GPE,NY
+Suffolk County,Suffolk County,GPE,NY
+Westchester County,Westchester County,GPE,NY
+DC,Washington D.C.,GPE,DC
+D.C.,Washington D.C.,GPE,DC
+Washington D.C.,Washington D.C.,GPE,DC
+The District,Washington D.C.,GPE,DC
+East River,East River,LOC,NY
+The East River,East River,LOC,NY
+East River's,East River,LOC,NY
+Long Island,Long Island,LOC,NY
+Long Island Sound,Long Island Sound,LOC,NY
+Harlem River,Harlem River,LOC,NY
+Hudson River,Hudson River,LOC,NY
+Jamaica Bay,Jamaica Bay,LOC,NY
+Flushing Bay,Flushing Bay,LOC,NY
+Hell Gate,Hell Gate,LOC,NY
+New York Harbor,New York Harbor,LOC,NY
+Randalls Island,Randall's Island,LOC,NY
+Randall's Island,Randall's Island,LOC,NY
+Wards Island,Ward's Island,LOC,NY
+Ward's Island,Ward's Island,LOC,NY
+Lower Manhattan,Lower Manhattan,LOC,NY
+Upper Manhattan,Upper Manhattan,LOC,NY
+MidManhattan,Mid-Manhattan,LOC,NY
+Mid-Manhattan,Mid-Manhattan,LOC,NY
+Harlem,Harlem,LOC,NY
+South America,South America,LOC,
+North America,North America,LOC,
+Central America,Central America,LOC,
+Latin America,Latin America,LOC,
+Niagara Falls,Niagara Falls,LOC,NY
+St. Lawrence River,St. Lawrence River,LOC,NY
+Triborough Bridge,Triborough Bridge,FAC,NY
+Triborough,Triborough Bridge,FAC,NY
+Brooklyn Queens Expressway,Brooklyn-Queens Expressway,FAC,NY
+Brooklyn-Queens Expressway,Brooklyn-Queens Expressway,FAC,NY
+Cross Bronx,Cross Bronx Expressway,FAC,NY
+CrossBronx Expressway,Cross Bronx Expressway,FAC,NY
+Cross Bronx Expressway,Cross Bronx Expressway,FAC,NY
+Cross-Bronx Expressway,Cross Bronx Expressway,FAC,NY
+United Nations headquarters,United Nations headquarters,FAC,NY
+UN headquarters,United Nations headquarters,FAC,NY
+Bronx-Whitestone Bridge,Bronx-Whitestone Bridge,FAC,NY
+Whitestone Bridge,Bronx-Whitestone Bridge,FAC,NY
+Bronx-Whitestone,Bronx-Whitestone Bridge,FAC,NY
+BronxWhitestone,Bronx-Whitestone Bridge,FAC,NY
+Ferry Point-Whitestone Bridge,Bronx-Whitestone Bridge,FAC,NY
+BronxWhitestone Bridge,Bronx-Whitestone Bridge,FAC,NY
+Throgs Neck,Throgs Neck Bridge,FAC,NY
+Throgs Neck Bridge,Throgs Neck Bridge,FAC,NY
+Marine Parkway Bridge,Marine Parkway Bridge,FAC,NY
+Marine Bridge,Marine Parkway Bridge,FAC,NY
+Whitestone,Whitestone Expressway,FAC,NY
+Whitestone Expressway,Whitestone Expressway,FAC,NY
+Clearview Expressway,Clearview Expressway,FAC,NY
+Clearview,Clearview Expressway,FAC,NY
+Bruckner,Bruckner Express,FAC,NY
+Bruckner Express,Bruckner Express,FAC,NY
+Bruckner Expressway,Bruckner Express,FAC,NY
+Triborough Stadium,Triborough Stadium,FAC,NY
+Henry Hudson Bridge,Henry Hudson Bridge,FAC,NY
+George Washington Bridge,George Washington Bridge,FAC,NY NJ
+Queensboro Bridge,Queensboro Bridge,FAC,NY
+Queensborough Bridge,Queensboro Bridge,FAC,NY
+Verrazano-Narrows Bridge,Verrazano-Narrows Bridge,FAC,NY
+VerrazanoNarrows Bridge,Verrazano-Narrows Bridge,FAC,NY
+Verrazano Bridge,Verrazano-Narrows Bridge,FAC,NY
+Narrows Crossing,Verrazano-Narrows Bridge,FAC,NY
+Narrows Bridge,Verrazano-Narrows Bridge,FAC,NY
+Brooklyn Bridge,Brooklyn Bridge,FAC,NY
+Cross Bay Bridge,Cross Bay Bridge,FAC,NY
+Alexander Hamilton Bridge,Alexander Hamilton Bridge,FAC,NY
+Battery Bridge,Brooklyn-Battery Tunnel,FAC,NY
+Brooklyn-Battery Tunnel,Brooklyn-Battery Tunnel,FAC,NY
+Brooklyn-Battery Bridge,Brooklyn-Battery Tunnel,FAC,NY
+Battery Crossing,Brooklyn-Battery Tunnel,FAC,NY
+Battery Tunnel,Brooklyn-Battery Tunnel,FAC,NY
+Brooklyn-Battery Crossing,Brooklyn-Battery Tunnel,FAC,NY
+Queens Midtown Tunnel,Queens-Midtown Tunnel,FAC,NY
+Queens-Midtown Tunnel,Queens-Midtown Tunnel,FAC,NY
+Lincoln Tunnel,Lincoln Tunnel,FAC,NY NJ
+Holland Tunnel,Holland Tunnel,FAC,NY NJ
+Long Island Expressway,Long Island Expressway,FAC,NY
+Major Deegan,Major Deegan Expressway,FAC,NY
+Major Deegan Expressway,Major Deegan Expressway,FAC,NY
+Van Wyck Expressway,Van Wyck Expressway,FAC,NY
+Bruckner Boulevard,Bruckner Boulevard,FAC,NY
+Gowanus Parkway,Gowanus Expressway,FAC,NY
+Gowanus Expressway,Gowanus Expressway,FAC,NY
+Prospect Expressway,Prospect Expressway,FAC,NY
+Sheridan Expressway,Sheridan Expressway,FAC,NY
+Lower Manhattan Expressway,Lower Manhattan Expressway,FAC,NY
+Upper Manhattan Expressway,Upper Manhattan Expressway,FAC,NY
+MidManhattan Expressway,Mid-Manhattan Expressway,FAC,NY
+Mid-Manhattan Expressway,Mid-Manhattan Expressway,FAC,NY
+Mid-Manhattan Elevated Expressway,Mid-Manhattan Expressway,FAC,NY
+Circumferential Parkway,Belt Parkway,FAC,NY
+Belt Parkway,Belt Parkway,FAC,NY
+Southern State Parkway,Southern State Parkway,FAC,NY
+Northern State Parkway,Northern State Parkway,FAC,NY
+Henry Hudson Parkway,Henry Hudson Parkway,FAC,NY
+Grand Central Parkway,Grand Central Parkway,FAC,NY
+Saw Mill River Parkway,Saw Mill River Parkway,FAC,NY
+Bronx River Parkway,Bronx River Parkway,FAC,NY
+Hutchinson River Parkway,Hutchinson River Parkway,FAC,NY
+Hutchinson River Parkway Extension,Hutchinson River Parkway Extension,FAC,NY
+Ocean Parkway,Ocean Parkway,FAC,NY
+Marine Parkway,Marine Parkway,FAC,NY
+Taconic Parkway,Taconic Parkway,FAC,NY
+Pelham Parkway,Pelham Parkway,FAC,NY
+Cross Island Parkway,Cross Island Parkway,FAC,NY
+Spuyten Duyvil Parkway,Spuyten Duyvil Parkway,FAC,NY
+Wantagh Parkway,Wantagh Parkway,FAC,NY
+Wantagh State Parkway,Wantagh Parkway,FAC,NY
+Wantagh Causeway,Wantagh Causeway,FAC,NY
+Meadowbrook Causeway,Meadowbrook Causeway,FAC,NY
+Robert Moses Causeway,Robert Moses Causeway,FAC,NY
+Sunrise Highway,Sunrise Highway,FAC,NY
+West Side Elevated Highway,West Side Highway,FAC,NY
+West Side Highway,West Side Highway,FAC,NY
+Harlem River Drive,Harlem River Drive,FAC,NY
+East River Drive,East River Drive,FAC,NY
+East River Drive Extension,East River Drive Extension,FAC,NY
+Riverside Drive,Riverside Drive,FAC,NY
+Northern Boulevard,Northern Boulevard,FAC,NY
+Southern Boulevard,Southern Boulevard,FAC,NY
+Queens Boulevard,Queens Boulevard,FAC,NY
+Woodhaven Boulevard,Woodhaven Boulevard,FAC,NY
+Marginal Boulevard,Marginal Boulevard,FAC,NY
+Jones Beach State Park,Jones Beach,FAC,NY
+Jones Beach,Jones Beach,FAC,NY
+Orchard Beach,Orchard Beach,FAC,NY
+Oak Beach,Oak Beach,FAC,NY
+Central Park,Central Park,FAC,NY
+Central Park West,Central Park West,FAC,NY
+Central Park Zoo,Central Park Zoo,FAC,NY
+Riverside Park,Riverside Park,FAC,NY
+Battery Park,Battery Park,FAC,NY
+Flushing Meadows,Flushing Meadows Park,FAC,NY
+Flushing Meadow Park,Flushing Meadows Park,FAC,NY
+Flushing Meadow,Flushing Meadows Park,FAC,NY
+Flushing Meadows Park,Flushing Meadows Park,FAC,NY
+Robert Moses State Park,Robert Moses State Park,FAC,NY
+Robert Moses Power Dam,Robert Moses Power Dam,FAC,NY

@@ -1,0 +1,1635 @@
+name,mentions,key,order
+New York,644,new york,0
+Long Island,444,long island,0
+Long Island,444,long island,1
+Triborough,329,triborough,0
+Triborough,329,triborough bridge,1
+New York City,263,new york city,0
+New York City,263,new york city,1
+Manhattan,226,manhattan,0
+Manhattan,226,manhattan,1
+Albany,175,albany,0
+Jones Beach,173,jones beach,0
+Jones Beach,173,jones beach,1
+Bronx,172,bronx,0
+Bronx,172,bronx,1
+Brooklyn,140,brooklyn,0
+Brooklyn,140,brooklyn,1
+East Tremont,125,east tremont,0
+Queens,125,queens,0
+Queens,125,queens,1
+America,125,america,0
+America,125,united states,1
+Tammany,103,tammany,0
+Central Park,103,central park,0
+Central Park,103,central park,1
+Harlem,99,harlem,0
+Harlem,99,harlem,1
+United States,99,united states,0
+United States,99,united states,1
+New York State,80,new york state,0
+New York State,80,new york state,1
+Washington,77,washington,0
+City Hall,71,city hall,0
+Triborough Bridge,69,triborough bridge,0
+Triborough Bridge,69,triborough bridge,1
+Riverside Park,65,riverside park,0
+Riverside Park,65,riverside park,1
+Babylon,62,babylon,0
+Manhattantown,61,manhattantown,0
+Randall’s Island,61,randalls island,0
+Randall’s Island,61,randalls island,1
+Aquarium,52,aquarium,0
+East River,48,east river,0
+East River,48,east river,1
+Nassau,43,nassau,0
+Island,42,island,0
+Suffolk,41,suffolk,0
+the West Side Improvement,41,west side improvement,0
+the North Shore,40,north shore,0
+Hudson,39,hudson,0
+Nassau County,38,nassau county,0
+Nassau County,38,nassau county,1
+Broadway,38,broadway,0
+Niagara,38,niagara,0
+Staten Island,37,staten island,0
+Staten Island,37,staten island,1
+New Jersey,36,new jersey,0
+the Lower East Side,35,lower east side,0
+Harlem River,34,harlem river,0
+Harlem River,34,harlem river,1
+Fire Island,34,fire island,0
+Third Avenue,34,third avenue,0
+Moscow,34,moscow,0
+Battery Park,34,battery park,0
+Battery Park,34,battery park,1
+Westchester,33,westchester,0
+Cross-Bronx Expressway,33,cross bronx expressway,0
+Cross-Bronx Expressway,33,cross bronx expressway,1
+Southern State Parkway,33,southern state parkway,0
+Southern State Parkway,33,southern state parkway,1
+Henry Hudson Parkway,33,henry hudson parkway,0
+Henry Hudson Parkway,33,henry hudson parkway,1
+La Guardia,32,la guardia,0
+Northern State Parkway,31,northern state parkway,0
+Northern State Parkway,31,northern state parkway,1
+Idlewild,30,idlewild,0
+Riverside Drive,30,riverside drive,0
+Riverside Drive,30,riverside drive,1
+Henry Hudson Bridge,29,henry hudson bridge,0
+Henry Hudson Bridge,29,henry hudson bridge,1
+Riverdale,28,riverdale,0
+Spuyten Duyvil,28,spuyten duyvil,0
+Long Island Expressway,28,long island expressway,0
+Long Island Expressway,28,long island expressway,1
+Suffolk County,27,suffolk county,0
+Suffolk County,27,suffolk county,1
+Fifth Avenue,27,fifth avenue,0
+the South Shore,25,south shore,0
+Manhattan Island,25,manhattan island,0
+Manhattan Island,25,manhattan,1
+Lower Manhattan,23,lower manhattan,0
+Lower Manhattan,23,lower manhattan,1
+Brooklyn-Battery Tunnel,23,brooklyn battery tunnel,0
+Brooklyn-Battery Tunnel,23,brooklyn battery tunnel,1
+West Side,22,west side,0
+the Taylor Estate,22,taylor estate,0
+Battery Crossing,21,battery crossing,0
+Battery Crossing,21,brooklyn battery tunnel,1
+Inwood Hill,21,inwood hill,0
+City of New York,21,new york,0
+City of New York,21,new york city,1
+Philadelphia,20,philadelphia,0
+State of New York,20,state of new york,0
+State of New York,20,new york state,1
+the Great South Bay,20,great south bay,0
+the Van Wyck,20,van wyck,0
+the Fourth Ward,19,fourth ward,0
+Europe,19,europe,0
+New Haven,19,new haven,0
+Sunken Meadow,18,sunken meadow,0
+Massena,18,massena,0
+125th Street,18,125th street,0
+Inwood Hill Park,18,inwood hill park,0
+Central Park West,18,central park west,0
+Central Park West,18,central park west,1
+West Side Highway,18,west side highway,0
+West Side Highway,18,west side highway,1
+Sunset Park,17,sunset park,0
+Rome,17,rome,0
+the “,17,the,0
+Lincoln Center,16,lincoln center,0
+Flushing Meadows,16,flushing meadows,0
+Flushing Meadows,16,flushing meadows park,1
+Belmont Lake,16,belmont lake,0
+Buffalo,16,buffalo,0
+Battery,16,battery,0
+Long Island Sound,15,long island sound,0
+Long Island Sound,15,long island sound,1
+George Washington Bridge,15,george washington bridge,0
+George Washington Bridge,15,george washington bridge,1
+Astoria,15,astoria,0
+Van Wyck Expressway,15,van wyck expressway,0
+Van Wyck Expressway,15,van wyck expressway,1
+Throgs Neck,15,throgs neck,0
+Throgs Neck,15,throgs neck bridge,1
+Grand Central Parkway,15,grand central parkway,0
+Grand Central Parkway,15,grand central parkway,1
+Gracie Mansion,15,gracie mansion,0
+Henry Hudson,14,henry hudson,0
+the Wheatley Hills,14,wheatley hills,0
+El,14,el,0
+Hempstead,14,hempstead,0
+Tavern-on-the-Green,14,tavern on the green,0
+St. Lawrence,13,st lawrence,0
+Orchard Beach,13,orchard beach,0
+Orchard Beach,13,orchard beach,1
+Valley Stream,13,valley stream,0
+Merrick Road,13,merrick road,0
+Ocean Parkway,13,ocean parkway,0
+Ocean Parkway,13,ocean parkway,1
+Belt Parkway,13,belt parkway,0
+Belt Parkway,13,belt parkway,1
+Casino,13,casino,0
+Fort Clinton,13,fort clinton,0
+Hudson River,13,hudson river,0
+Hudson River,13,hudson river,1
+Arsenal,13,arsenal,0
+Westchester County,13,westchester county,0
+Westchester County,13,westchester county,1
+Saw Mill River Parkway,12,saw mill river parkway,0
+Saw Mill River Parkway,12,saw mill river parkway,1
+the Southern State,12,southern state,0
+England,12,england,0
+Van Cortlandt Park,12,van cortlandt park,0
+Narrows Bridge,12,narrows bridge,0
+Narrows Bridge,12,verrazano narrows bridge,1
+the Northern State,12,northern state,0
+Crotona Park,12,crotona park,0
+Coney Island,11,coney island,0
+East Islip,11,east islip,0
+Wantagh,11,wantagh,0
+Rochester,11,rochester,0
+Heckscher State Park,11,heckscher state park,0
+Crossing,11,crossing,0
+a “,11,a,0
+the Assembly Chamber,11,assembly chamber,0
+the Executive Chamber,11,executive chamber,0
+Bronx-Whitestone Bridge,11,bronx whitestone bridge,0
+Bronx-Whitestone Bridge,11,bronx whitestone bridge,1
+the Executive Mansion,10,executive mansion,0
+Marine Parkway,10,marine parkway,0
+Marine Parkway,10,marine parkway,1
+Queens-Midtown Tunnel,10,queens midtown tunnel,0
+Queens-Midtown Tunnel,10,queens midtown tunnel,1
+Syracuse,10,syracuse,0
+Palisades,10,palisades,0
+the New World,10,new world,0
+New England,10,new england,0
+Connecticut,10,connecticut,0
+Queensborough Bridge,10,queensborough bridge,0
+Queensborough Bridge,10,queensboro bridge,1
+Thompson Avenue,10,thompson avenue,0
+Northern Boulevard,10,northern boulevard,0
+Northern Boulevard,10,northern boulevard,1
+East River Drive,10,east river drive,0
+East River Drive,10,east river drive,1
+the Municipal Building,10,municipal building,0
+Flushing Meadows Park,10,flushing meadows park,0
+Flushing Meadows Park,10,flushing meadows park,1
+Lincoln Tunnel,10,lincoln tunnel,0
+Lincoln Tunnel,10,lincoln tunnel,1
+Coliseum,10,coliseum,0
+Jamaica Bay,10,jamaica bay,0
+Jamaica Bay,10,jamaica bay,1
+Ohio,9,ohio,0
+Biltmore,9,biltmore,0
+Atlantic,9,atlantic,0
+Pennsylvania,9,pennsylvania,0
+Cross,9,cross,0
+Paris,9,paris,0
+Niagara Falls,9,niagara falls,0
+Niagara Falls,9,niagara falls,1
+Captree,9,captree,0
+Glen Cove,9,glen cove,0
+Randall’s,9,randall,0
+Throgs Neck Bridge,9,throgs neck bridge,0
+Throgs Neck Bridge,9,throgs neck bridge,1
+Bronx River Parkway,9,bronx river parkway,0
+Bronx River Parkway,9,bronx river parkway,1
+Major Deegan Expressway,9,major deegan expressway,0
+Major Deegan Expressway,9,major deegan expressway,1
+Brooklyn Bridge,9,brooklyn bridge,0
+Brooklyn Bridge,9,brooklyn bridge,1
+Robert Moses State Park,8,robert moses state park,0
+Robert Moses State Park,8,robert moses state park,1
+Montauk Point,8,montauk point,0
+Robert Moses Power Dam,8,robert moses power dam,0
+Robert Moses Power Dam,8,robert moses power dam,1
+Central Park Zoo,8,central park zoo,0
+Central Park Zoo,8,central park zoo,1
+Lloyd Neck,8,lloyd neck,0
+Holland Tunnel,8,holland tunnel,0
+Holland Tunnel,8,holland tunnel,1
+Seventy-second Street,8,seventy second street,0
+Hell Gate,8,hell gate,0
+Hell Gate,8,hell gate,1
+Florida,8,florida,0
+U.S.,8,u s,0
+U.S.,8,united states,1
+Narrows Crossing,8,narrows crossing,0
+Narrows Crossing,8,verrazano narrows bridge,1
+Hutchinson River Parkway,8,hutchinson river parkway,0
+Hutchinson River Parkway,8,hutchinson river parkway,1
+London,8,london,0
+Russia,8,russia,0
+LIRR,8,lirr,0
+Verrazano,8,verrazano,0
+Rockaways,8,rockaways,0
+Verrazano Bridge,8,verrazano bridge,0
+Verrazano Bridge,8,verrazano narrows bridge,1
+Kissena,8,kissena,0
+Oak Beach,8,oak beach,0
+Oak Beach,8,oak beach,1
+Fair,8,fair,0
+Ward’s Island,8,wards island,0
+Ward’s Island,8,wards island,1
+Atlantic Avenue,7,atlantic avenue,0
+California,7,california,0
+Queensborough,7,queensborough,0
+the Empire State Building,7,empire state building,0
+Jamaica,7,jamaica,0
+Wantagh Causeway,7,wantagh causeway,0
+Wantagh Causeway,7,wantagh causeway,1
+Jacob Riis Park,7,jacob riis park,0
+Verrazano-Narrows Bridge,7,verrazano narrows bridge,0
+Verrazano-Narrows Bridge,7,verrazano narrows bridge,1
+Chicago,7,chicago,0
+Gowanus Parkway,7,gowanus parkway,0
+Gowanus Parkway,7,gowanus expressway,1
+Huntington,7,huntington,0
+Concourse,7,concourse,0
+the Council Chamber,7,council chamber,0
+Montauk,7,montauk,0
+Venice,7,venice,0
+Bowery,7,bowery,0
+Circumferential Parkway,7,circumferential parkway,0
+Circumferential Parkway,7,belt parkway,1
+Oyster Bay,7,oyster bay,0
+Gracie Terrace,7,gracie terrace,0
+Bronx-Whitestone,7,bronx whitestone,0
+Bronx-Whitestone,7,bronx whitestone bridge,1
+Stuyvesant Town,7,stuyvesant town,0
+Southern Boulevard,7,southern boulevard,0
+Southern Boulevard,7,southern boulevard,1
+the Marine Theater,7,marine theater,0
+Bethpage,6,bethpage,0
+Belmont,6,belmont,0
+CrossBronx Expressway,6,crossbronx expressway,0
+CrossBronx Expressway,6,cross bronx expressway,1
+Fort Tryon,6,fort tryon,0
+Prospect,6,prospect,0
+Bryant Park,6,bryant park,0
+Jericho Turnpike,6,jericho turnpike,0
+the Gold Coast,6,gold coast,0
+City,6,city,0
+Red Hook,6,red hook,0
+Hunters Island,6,hunters island,0
+Harlem River Drive,6,harlem river drive,0
+Harlem River Drive,6,harlem river drive,1
+mid-,6,mid,0
+Heckscher,6,heckscher,0
+Jones Beach State Park,6,jones beach state park,0
+Jones Beach State Park,6,jones beach,1
+Hyde Park,6,hyde park,0
+City Hall Park,6,city hall park,0
+Rockaway,6,rockaway,0
+Bruckner Expressway,6,bruckner expressway,0
+Bruckner Expressway,6,bruckner express,1
+Ward’s,6,ward,0
+Wisconsin,6,wisconsin,0
+Peter Cooper Village,6,peter cooper village,0
+Adirondacks,6,adirondacks,0
+Detroit,6,detroit,0
+Lynbrook,6,lynbrook,0
+Brooklyn-Queens Expressway,6,brooklyn queens expressway,0
+Brooklyn-Queens Expressway,6,brooklyn queens expressway,1
+Castle Garden,6,castle garden,0
+Boston,6,boston,0
+Cold Spring Harbor,6,cold spring harbor,0
+Rockville Centre,6,rockville centre,0
+Van Cortlandt,6,van cortlandt,0
+Marble Hill,6,marble hill,0
+Cleveland,6,cleveland,0
+Dix Hills,6,dix hills,0
+Belmont Mansion,6,belmont mansion,0
+New York Harbor,6,new york harbor,0
+New York Harbor,6,new york harbor,1
+Castle Clinton,6,castle clinton,0
+the Niagara Frontier,6,niagara frontier,0
+Narrows,6,narrows,0
+Washington Square,5,washington square,0
+Bruckner,5,bruckner,0
+Bruckner,5,bruckner express,1
+Taconic Parkway,5,taconic parkway,0
+Taconic Parkway,5,taconic parkway,1
+Flushing,5,flushing,0
+Drive,5,drive,0
+Rhine,5,rhine,0
+Idlewild Airport,5,idlewild airport,0
+Dwight Street,5,dwight street,0
+Puerto Rico,5,puerto rico,0
+Corlears Hook,5,corlears hook,0
+Alley Pond,5,alley pond,0
+Hempstead Town,5,hempstead town,0
+Hampton Bays,5,hampton bays,0
+Gilgo,5,gilgo,0
+Fire Island State Park,5,fire island state park,0
+Freeport,5,freeport,0
+Burma Road,5,burma road,0
+South America,5,south america,0
+South America,5,south america,1
+Capitol,5,capitol,0
+Sixty-seventh Street,5,sixty seventh street,0
+Niagara State Park,5,niagara state park,0
+Menagerie,5,menagerie,0
+Texas,5,texas,0
+the Grand Ballroom,5,grand ballroom,0
+Madison Square Garden,5,madison square garden,0
+Sunrise Highway,5,sunrise highway,0
+Sunrise Highway,5,sunrise highway,1
+Lower Manhattan Expressway,5,lower manhattan expressway,0
+Lower Manhattan Expressway,5,lower manhattan expressway,1
+Egypt,5,egypt,0
+Tremont,5,tremont,0
+Shea Stadium,5,shea stadium,0
+Fifty-fifth Street,5,fifty fifth street,0
+Northern,5,northern,0
+Rodman Neck,5,rodman neck,0
+Hog Island,5,hog island,0
+Manhattan Borough,5,manhattan borough,0
+Manhattan Borough,5,manhattan,1
+Thirtieth Street,5,thirtieth street,0
+Second Avenue,5,second avenue,0
+Sound Crossing,5,sound crossing,0
+Oxford,5,oxford,0
+Cloisters,5,cloisters,0
+Williamsburg,5,williamsburg,0
+the Cross Bay,5,cross bay,0
+Improvement,5,improvement,0
+West Side Elevated Highway,5,west side elevated highway,0
+West Side Elevated Highway,5,west side highway,1
+Amityville,4,amityville,0
+Alley Pond Park,4,alley pond park,0
+Queens Boulevard,4,queens boulevard,0
+Queens Boulevard,4,queens boulevard,1
+Wantagh Parkway,4,wantagh parkway,0
+Wantagh Parkway,4,wantagh parkway,1
+York Avenue,4,york avenue,0
+Alabama,4,alabama,0
+IRT,4,irt,0
+the West,4,west,0
+125th,4,125th,0
+Robert Moses Causeway,4,robert moses causeway,0
+Robert Moses Causeway,4,robert moses causeway,1
+Belmont Lake State Park,4,belmont lake state park,0
+Plaza,4,plaza,0
+Columbus Circle,4,columbus circle,0
+Canal Street,4,canal street,0
+Clearview Expressway,4,clearview expressway,0
+Clearview Expressway,4,clearview expressway,1
+Oliver Street,4,oliver street,0
+Flushing Bay,4,flushing bay,0
+Flushing Bay,4,flushing bay,1
+Brooklyn-Battery Bridge,4,brooklyn battery bridge,0
+Brooklyn-Battery Bridge,4,brooklyn battery tunnel,1
+Second Avenue Subway,4,second avenue subway,0
+Meadowbrook Causeway,4,meadowbrook causeway,0
+Meadowbrook Causeway,4,meadowbrook causeway,1
+Mexico,4,mexico,0
+France,4,france,0
+Massachusetts,4,massachusetts,0
+Grand Central,4,grand central,0
+the East,4,east,0
+Riverhead,4,riverhead,0
+Sands Point,4,sands point,0
+Bayonne,4,bayonne,0
+Bay Shore,4,bay shore,0
+Gowanus,4,gowanus,0
+Bay Ridge,4,bay ridge,0
+Pelham Parkway,4,pelham parkway,0
+Pelham Parkway,4,pelham parkway,1
+Marginal Boulevard,4,marginal boulevard,0
+Marginal Boulevard,4,marginal boulevard,1
+Cross Island Parkway,4,cross island parkway,0
+Cross Island Parkway,4,cross island parkway,1
+Pennsylvania Station,4,pennsylvania station,0
+Hither Hills,4,hither hills,0
+the Llanerch Pool,4,llanerch pool,0
+Utica,4,utica,0
+Long Island City,4,long island city,0
+Long Island City,4,long island city,1
+Long Beach,4,long beach,0
+Fort Tryon Park,4,fort tryon park,0
+Soundview,4,soundview,0
+New Yorkers,4,new yorkers,0
+East Tremont Avenue,4,east tremont avenue,0
+Stuyvesant Heights,4,stuyvesant heights,0
+Barbizon,4,barbizon,0
+Sound,4,sound,0
+Smithtown,4,smithtown,0
+Jersey,4,jersey,0
+Islip,4,islip,0
+Washington Bridge,4,washington bridge,0
+Warm Springs,4,warm springs,0
+Hutchinson River Parkway Extension,4,hutchinson river parkway extension,0
+Hutchinson River Parkway Extension,4,hutchinson river parkway extension,1
+West Drive,4,west drive,0
+Battery Parking Garage,4,battery parking garage,0
+Battery Bridge,4,battery bridge,0
+Battery Bridge,4,brooklyn battery tunnel,1
+East River Drive Extension,4,east river drive extension,0
+East River Drive Extension,4,east river drive extension,1
+Mid-Manhattan,4,mid manhattan,0
+Mid-Manhattan,4,mid manhattan,1
+Rockefeller Center,4,rockefeller center,0
+Spain,4,spain,0
+Catskills,4,catskills,0
+Brooklyn-Battery Crossing,4,brooklyn battery crossing,0
+Brooklyn-Battery Crossing,4,brooklyn battery tunnel,1
+Mid-Manhattan Elevated Expressway,4,mid manhattan elevated expressway,0
+Mid-Manhattan Elevated Expressway,4,mid manhattan expressway,1
+Times Square,4,times square,0
+Fourteenth Street,4,fourteenth street,0
+Chapel Street,4,chapel street,0
+the Assembly Parlor,3,assembly parlor,0
+-,3,,0
+100th Street,3,100th street,0
+Alexander Hamilton Bridge,3,alexander hamilton bridge,0
+Alexander Hamilton Bridge,3,alexander hamilton bridge,1
+the White House,3,white house,0
+Whitestone,3,whitestone,0
+Whitestone,3,whitestone expressway,1
+Autobahnen,3,autobahnen,0
+Bethpage State Park,3,bethpage state park,0
+Belt,3,belt,0
+Yonkers,3,yonkers,0
+110th Street,3,110th street,0
+Colonial Park,3,colonial park,0
+Conduit,3,conduit,0
+Damrosch Park,3,damrosch park,0
+Deer Range Park,3,deer range park,0
+Deer Range,3,deer range,0
+Colosseum,3,colosseum,0
+the Atlantic Ocean,3,atlantic ocean,0
+Barbados,3,barbados,0
+Babylon Town,3,babylon town,0
+the Virgin Islands,3,virgin islands,0
+the Congress Hotel,3,congress hotel,0
+Astoria Pool,3,astoria pool,0
+Adirondack,3,adirondack,0
+an “,3,an,0
+Atlantic City,3,atlantic city,0
+Whitestone Bridge,3,whitestone bridge,0
+Whitestone Bridge,3,bronx whitestone bridge,1
+Troy,3,troy,0
+the Twin Islands,3,twin islands,0
+Travia,3,travia,0
+Lucerne,3,lucerne,0
+Hayden Planetarium,3,hayden planetarium,0
+Park,3,park,0
+the Pale of Settlement,3,pale of settlement,0
+Valley Stream State Park,3,valley stream state park,0
+the Hall of Records,3,hall of records,0
+Madison,3,madison,0
+Marine,3,marine,0
+Morrisania,3,morrisania,0
+Bruckner Boulevard,3,bruckner boulevard,0
+Bruckner Boulevard,3,bruckner boulevard,1
+Mohegan Lake,3,mohegan lake,0
+Brownsville,3,brownsville,0
+the State Capitol,3,state capitol,0
+the Marine Dining Room,3,marine dining room,0
+Marine Parkway Bridge,3,marine parkway bridge,0
+Marine Parkway Bridge,3,marine parkway bridge,1
+Massapequa,3,massapequa,0
+Gramercy Park,3,gramercy park,0
+the Grand Concourse,3,grand concourse,0
+Marine Park,3,marine park,0
+Forty-sixth Street,3,forty sixth street,0
+Fourth Avenue,3,fourth avenue,0
+the Empire State,3,empire state,0
+the Empire State,3,new york state,1
+Eleventh Avenue,3,eleventh avenue,0
+Merrick,3,merrick,0
+Madrid,3,madrid,0
+the North Hills,3,north hills,0
+Clearwater,3,clearwater,0
+the Old Neighborhood,3,old neighborhood,0
+Elberon,3,elberon,0
+Central Avenue,3,central avenue,0
+Unisphere,3,unisphere,0
+Cross Bay Bridge,3,cross bay bridge,0
+Cross Bay Bridge,3,cross bay bridge,1
+Corona,3,corona,0
+San Francisco,3,san francisco,0
+Dutchess County,3,dutchess county,0
+the Fair Administration Building,3,fair administration building,0
+St. Lawrence River,3,st lawrence river,0
+St. Lawrence River,3,st lawrence river,1
+Spuyten Duyvil Parkway,3,spuyten duyvil parkway,0
+Spuyten Duyvil Parkway,3,spuyten duyvil parkway,1
+Sunken Meadow State Park,3,sunken meadow state park,0
+the Fulton Fish Market,3,fulton fish market,0
+Foley Square,3,foley square,0
+Erie County,3,erie county,0
+Seventy-ninth Street,3,seventy ninth street,0
+the Senate Chamber,3,senate chamber,0
+Chamber,3,chamber,0
+Eastern Europe,3,eastern europe,0
+the Oak Room,3,oak room,0
+Fifty-ninth Street,3,fifty ninth street,0
+Eighth,3,eighth,0
+Garden,3,garden,0
+the Tiger Room,3,tiger room,0
+South Jamaica,3,south jamaica,0
+Erie,3,erie,0
+South Bronx,3,south bronx,0
+South Bronx,3,bronx,1
+Sheridan,3,sheridan,0
+Fort Schuyler,3,fort schuyler,0
+Lake Placid,3,lake placid,0
+Lake George,3,lake george,0
+West End Avenue,3,west end avenue,0
+the West Bathhouse,3,west bathhouse,0
+192nd Street,3,192nd street,0
+Hempstead Lake,3,hempstead lake,0
+Los Angeles,3,los angeles,0
+La Guardia Airport,3,la guardia airport,0
+Jackson Heights,3,jackson heights,0
+Jacob Riis,3,jacob riis,0
+Italy,3,italy,0
+Interborough,3,interborough,0
+Willowbrook,3,willowbrook,0
+the Upper West Side,3,upper west side,0
+Woodhaven Boulevard,3,woodhaven boulevard,0
+Woodhaven Boulevard,3,woodhaven boulevard,1
+Upper Manhattan Expressway,3,upper manhattan expressway,0
+Upper Manhattan Expressway,3,upper manhattan expressway,1
+Wolfe’s Pond Park,2,wolfes pond park,0
+Washburn,2,washburn,0
+the Washburn Wire Works,2,washburn wire works,0
+US,2,us,0
+US,2,united states,1
+Letchworth Gorge,2,letchworth gorge,0
+Letchworth State Park,2,letchworth state park,0
+Jerome Avenue,2,jerome avenue,0
+Jesup Avenue,2,jesup avenue,0
+Islip Township,2,islip township,0
+Israel,2,israel,0
+The Interborough Parkway,2,interborough parkway,0
+the Hotel Commodore,2,hotel commodore,0
+Houston,2,houston,0
+Hudson Bay,2,hudson bay,0
+Kensico,2,kensico,0
+Kew Gardens,2,kew gardens,0
+Key West,2,key west,0
+Kingston,2,kingston,0
+Indian Lake,2,indian lake,0
+Indonesia,2,indonesia,0
+Whitlock Avenue,2,whitlock avenue,0
+Wildwood,2,wildwood,0
+Westbury House,2,westbury house,0
+Atlantic Village,2,atlantic village,0
+Venezuela,2,venezuela,0
+Vatican,2,vatican,0
+Lake Welch Beach,2,lake welch beach,0
+Hutchinson River,2,hutchinson river,0
+Illinois,2,illinois,0
+Hudson Valley,2,hudson valley,0
+Hempstead Lake State Park,2,hempstead lake state park,0
+Hempstead Turnpike,2,hempstead turnpike,0
+Henry Hudson Memorial Park,2,henry hudson memorial park,0
+Laurelton,2,laurelton,0
+West Farms,2,west farms,0
+Waterbury,2,waterbury,0
+Baton Rouge,2,baton rouge,0
+Battery Place,2,battery place,0
+Bavaria,2,bavaria,0
+St. Nicholas,2,st nicholas,0
+Sheridan Expressway,2,sheridan expressway,0
+Sheridan Expressway,2,sheridan expressway,1
+Sixty-fourth Street,2,sixty fourth street,0
+Sixty-third,2,sixty third,0
+South,2,south,0
+Eighty-seventh Street,2,eighty seventh street,0
+the Niagara Park,2,niagara park,0
+Nile,2,nile,0
+Ninety-fifth Street,2,ninety fifth street,0
+Newark Airport,2,newark airport,0
+Mount Corona,2,mount corona,0
+Mount Vernon,2,mount vernon,0
+Flushing River,2,flushing river,0
+Fordham,2,fordham,0
+Fordham Road,2,fordham road,0
+Flushing Meadow,2,flushing meadow,0
+Flushing Meadow,2,flushing meadows park,1
+Expressway,2,expressway,0
+Caracas,2,caracas,0
+Caribbean,2,caribbean,0
+Carnegie Hall,2,carnegie hall,0
+BronxWhitestone Bridge,2,bronxwhitestone bridge,0
+BronxWhitestone Bridge,2,bronx whitestone bridge,1
+Centre Street,2,centre street,0
+Schenectady,2,schenectady,0
+Norway,2,norway,0
+Normandy,2,normandy,0
+Obelisk,2,obelisk,0
+Ocean,2,ocean,0
+New York Coliseum,2,new york coliseum,0
+Ferry Point-Whitestone Bridge,2,ferry point whitestone bridge,0
+Ferry Point-Whitestone Bridge,2,bronx whitestone bridge,1
+Federal Hall,2,federal hall,0
+Fieldston,2,fieldston,0
+Spanish Pavilion,2,spanish pavilion,0
+Speedway,2,speedway,0
+Calcutta,2,calcutta,0
+Camp Madison,2,camp madison,0
+Canossa,2,canossa,0
+St. James,2,st james,0
+Syrian Quarter,2,syrian quarter,0
+Taconic,2,taconic,0
+Mid-Manhattan Expressway,2,mid manhattan expressway,0
+Mid-Manhattan Expressway,2,mid manhattan expressway,1
+Mississippi,2,mississippi,0
+Mobile,2,mobile,0
+Geneva,2,geneva,0
+Germany,2,germany,0
+First Avenue,2,first avenue,0
+Morningside,2,morningside,0
+the Thomas Jefferson Pool,2,thomas jefferson pool,0
+Timber Point,2,timber point,0
+Tavern,2,tavern,0
+Tavern-on-theGreen,2,tavern on thegreen,0
+Taylor Mansion,2,taylor mansion,0
+BrooklynQueens Expressway,2,brooklynqueens expressway,0
+Bush Terminal,2,bush terminal,0
+the Black Hole,2,black hole,0
+Borough Halls,2,borough halls,0
+Third,2,third,0
+Third Avenue El,2,third avenue el,0
+State Street,2,state street,0
+Marine Parks,2,marine parks,0
+Marmion,2,marmion,0
+Gracie Square,2,gracie square,0
+Grade Mansion,2,grade mansion,0
+Gotham,2,gotham,0
+Gotham,2,new york city,1
+Great Britain,2,great britain,0
+Forty-seventh Street,2,forty seventh street,0
+Fourteenth,2,fourteenth,0
+Meadowbrook,2,meadowbrook,0
+the Metropolitan Museum of Art,2,metropolitan museum of art,0
+Old Westbury,2,old westbury,0
+Orient Point,2,orient point,0
+Elevated Highway,2,elevated highway,0
+Eighty-sixth Street,2,eighty sixth street,0
+Dodgeville,2,dodgeville,0
+Douglaston,2,douglaston,0
+Owl’s Head Park,2,owls head park,0
+Oyster Bay Town,2,oyster bay town,0
+Ninth,2,ninth,0
+No. 820,2,no 820,0
+North,2,north,0
+North Carolina,2,north carolina,0
+the North Pole,2,north pole,0
+Ninety-second Street,2,ninety second street,0
+Scandinavia,2,scandinavia,0
+Second,2,second,0
+Clinton Avenue,2,clinton avenue,0
+the City Building,2,city building,0
+Co op City,2,co op city,0
+Cold Spring,2,cold spring,0
+City Park,2,city park,0
+the Central Tier,2,central tier,0
+Mexico City,2,mexico city,0
+Miami,2,miami,0
+Mackay,2,mackay,0
+Maine,2,maine,0
+Major Deegan,2,major deegan,0
+Major Deegan,2,major deegan expressway,1
+Greenwich,2,greenwich,0
+Goethals,2,goethals,0
+Governor’s Island,2,governors island,0
+Gowanus Expressway,2,gowanus expressway,0
+Gowanus Expressway,2,gowanus expressway,1
+Gowanus House,2,gowanus house,0
+Triborough Stadium,2,triborough stadium,0
+Triborough Stadium,2,triborough stadium,1
+Tunnel,2,tunnel,0
+Turtle Bay,2,turtle bay,0
+Breezy Point,2,breezy point,0
+Britain,2,britain,0
+the British Empire,2,british empire,0
+Bay,2,bay,0
+Ulster County,2,ulster county,0
+United Nations Headquarters,2,united nations headquarters,0
+United Nations Headquarters,2,united nations headquarters,1
+the Upper Bay,2,upper bay,0
+Upper Darby,2,upper darby,0
+Thirty-sixth Street,2,thirty sixth street,0
+the City Council Chamber,2,city council chamber,0
+Chrystie-Forsyth Park,2,chrystie forsyth park,0
+Sacramento,2,sacramento,0
+Roosevelt Avenue,2,roosevelt avenue,0
+Sao Paulo,2,sao paulo,0
+Saratoga,2,saratoga,0
+Reckendorf,2,reckendorf,0
+Richmond,2,richmond,0
+River Rouge,2,river rouge,0
+QueensMidtown Tunnel,2,queensmidtown tunnel,0
+Rail Road,2,rail road,0
+Prospect Park,2,prospect park,0
+Palisades Interstate Park,2,palisades interstate park,0
+the Palisades Interstate Parkway,2,palisades interstate parkway,0
+Dyker Beach Park,2,dyker beach park,0
+Cross Island,2,cross island,0
+County Mayo,2,county mayo,0
+Peacock Point,2,peacock point,0
+Pelham Bay Park,2,pelham bay park,0
+the Old Country,2,old country,0
+Thomas Jefferson Park,2,thomas jefferson park,0
+Mansion,2,mansion,0
+Marathon Parkway,2,marathon parkway,0
+Mall,2,mall,0
+Lincoln,2,lincoln,0
+The Little Flower,2,little flower,0
+Highbridge Park,2,highbridge park,0
+Hempstead Township,2,hempstead township,0
+Hillside Avenue,2,hillside avenue,0
+Great Neck,2,great neck,0
+Hillside,2,hillside,0
+Hall,2,hall,0
+a Hall of Science,2,hall of science,0
+Upper Manhattan,2,upper manhattan,0
+Upper Manhattan,2,upper manhattan,1
+Bedford-Stuyvesant,2,bedford stuyvesant,0
+Binghamton,2,binghamton,0
+Australia,2,australia,0
+the Western Hemisphere,2,western hemisphere,0
+Wheatley,2,wheatley,0
+145th Street,2,145th street,0
+155th Street,2,155th street,0
+Pineapple Street,2,pineapple street,0
+Pocantico Hills,2,pocantico hills,0
+Riverton Houses,2,riverton houses,0
+Poughkeepsie,2,poughkeepsie,0
+Crotona Park North,2,crotona park north,0
+Cunningham,2,cunningham,0
+Dayton,2,dayton,0
+Death Avenue,2,death avenue,0
+PS 44,2,ps 44,0
+Putnam,2,putnam,0
+Putnam County,2,putnam county,0
+Ronan,2,ronan,0
+Roslyn,2,roslyn,0
+Rushing Meadows,2,rushing meadows,0
+Babylon Township,2,babylon township,0
+the Waldorf-Astoria,2,waldorf astoria,0
+Wall Street,2,wall street,0
+Wantagh State Parkway,2,wantagh state parkway,0
+Wantagh State Parkway,2,wantagh parkway,1
+Asia Minor,2,asia minor,0
+Astoria Boulevard,2,astoria boulevard,0
+Astoria Park,2,astoria park,0
+Watkins Glen,2,watkins glen,0
+Weinberg,2,weinberg,0
+Ireland,2,ireland,0
+Alexandria,2,alexandria,0
+White Plains,2,white plains,0
+Whiteface Mountain,2,whiteface mountain,0
+Whitestone Expressway,2,whitestone expressway,0
+Whitestone Expressway,2,whitestone expressway,1
+182nd Street,2,182nd street,0
+Alleghenies,2,alleghenies,0
+Ward’s Island Pedestrian Bridge,2,wards island pedestrian bridge,0
+Zeckendorf,1,zeckendorf,0
+106th Street,1,106th street,0
+109th Street,1,109th street,0
+111th Street,1,111th street,0
+116th,1,116th,0
+124th Street,1,124th street,0
+126th Street,1,126th street,0
+134th Street,1,134th street,0
+the 135th Street School,1,135th street school,0
+138th Street,1,138th street,0
+146th,1,146th,0
+146th Street,1,146th street,0
+Westhampton,1,westhampton,0
+Westmeath,1,westmeath,0
+Weehawken,1,weehawken,0
+Weeping Beech Park,1,weeping beech park,0
+Welfare Island,1,welfare island,0
+Athens,1,athens,0
+Atlanta,1,atlanta,0
+the Atlantic Coast,1,atlantic coast,0
+Asia,1,asia,0
+Astoria Ferry,1,astoria ferry,0
+the Baroque Suite,1,baroque suite,0
+Barrett Park,1,barrett park,0
+Baruch Houses,1,baruch houses,0
+Baalbek,1,baalbek,0
+West Berlin,1,west berlin,0
+West Eightyseventh Street,1,west eightyseventh street,0
+West End,1,west end,0
+Waterloo Bridge,1,waterloo bridge,0
+Ashokan,1,ashokan,0
+Alpine,1,alpine,0
+Alps,1,alps,0
+Amsterdam Avenue,1,amsterdam avenue,0
+the Battery Aquarium,1,battery aquarium,0
+“Battery Dan” Finn’s,1,battery dan finn,0
+Barbary,1,barbary,0
+the Barbizon Hotel,1,barbizon hotel,0
+Water Street,1,water street,0
+Water Tower,1,water tower,0
+Ward’s Island Park,1,wards island park,0
+Ward’s Island Sewage Disposal Plant,1,wards island sewage disposal plant,0
+Andover,1,andover,0
+Angeles,1,angeles,0
+Ard os oo lene,1,ard os oo lene,0
+Arverne,1,arverne,0
+John F. Kennedy) Airport,1,john f kennedy airport,0
+John Jay Park,1,john jay park,0
+Joint Program,1,joint program,0
+Judengassen,1,judengassen,0
+Jericho,1,jericho,0
+Jersey City,1,jersey city,0
+the Jersey shore,1,jersey shore,0
+JHS 44,1,jhs 44,0
+Hornell,1,hornell,0
+Jacob Riis Houses,1,jacob riis houses,0
+the Jamaica Terminal of the,1,jamaica terminal of the,0
+Japan,1,japan,0
+IRT White Plains Road,1,irt white plains road,0
+Islip Town,1,islip town,0
+the Islip Town Hall,1,islip town hall,0
+John D.,1,john d,0
+Houses,1,houses,0
+Houston Street,1,houston street,0
+Hollywood,1,hollywood,0
+the Holy Land,1,holy land,0
+Hoover Valley,1,hoover valley,0
+Hoovervilles,1,hoovervilles,0
+Horace Harding,1,horace harding,0
+Horace Harding Expressway,1,horace harding expressway,0
+Knoxville,1,knoxville,0
+Juniper Valley,1,juniper valley,0
+Kansas,1,kansas,0
+Kappock Street,1,kappock street,0
+Kensico Dam,1,kensico dam,0
+Key West Western Union,1,key west western union,0
+John Boyd Thacher Park,1,john boyd thacher park,0
+House of Refuge,1,house of refuge,0
+Huntington Township,1,huntington township,0
+the Hotel Roosevelt,1,hotel roosevelt,0
+a “Ladies Refreshment Salon”,1,ladies refreshment salon,0
+Lafayette,1,lafayette,0
+the Lake of Lucerne,1,lake of lucerne,0
+Lake Oscawana,1,lake oscawana,0
+Korea,1,korea,0
+L.I. PARK,1,l i park,0
+the Heckscher State Parkway Spur,1,heckscher state parkway spur,0
+Hell’s Kitchen,1,hells kitchen,0
+Hempstead Harbor,1,hempstead harbor,0
+Hyler’s,1,hyler,0
+Iceland,1,iceland,0
+Idlewild Point,1,idlewild point,0
+Impellitteri,1,impellitteri,0
+Hunters,1,hunters,0
+Laurance,1,laurance,0
+Laurel Hollow,1,laurel hollow,0
+the Laurelton Parkway,1,laurelton parkway,0
+Lefrak City,1,lefrak city,0
+Letch worth Park,1,letch worth park,0
+Labor Temple,1,labor temple,0
+a “Hendrick Hudson Bridge,1,hendrick hudson bridge,0
+Henry Barnes,1,henry barnes,0
+Letchworth,1,letchworth,0
+Letchworth Park,1,letchworth park,0
+Lexington Avenue,1,lexington avenue,0
+Lexington Avenue IRT line,1,lexington avenue irt line,0
+Liberty,1,liberty,0
+Lillian Wald and,1,lillian wald and,0
+the Land of Opportunity,1,land of opportunity,0
+Latin East,1,latin east,0
+Holland,1,holland,0
+Henry Street Settlement,1,henry street settlement,0
+Herald Square,1,herald square,0
+High Hill,1,high hill,0
+High Hill Beach,1,high hill beach,0
+the Highbridge Aqueduct,1,highbridge aqueduct,0
+Highland,1,highland,0
+Highways,1,highways,0
+Great Kills,1,great kills,0
+Great Kills and,1,great kills and,0
+Great Lawn,1,great lawn,0
+the Great Wall of China,1,great wall of china,0
+the Great Wigwam,1,great wigwam,0
+Greenpoint,1,greenpoint,0
+Hither Hills State Park,1,hither hills state park,0
+Hole of Calcutta,1,hole of calcutta,0
+Lower,1,lower,0
+the Lower Bay,1,lower bay,0
+Long Islands,1,long islands,0
+Long Sault Control Dam,1,long sault control dam,0
+the Guggenheim Band Shell,1,guggenheim band shell,0
+Half Moon,1,half moon,0
+Hamilton,1,hamilton,0
+Hamilton Avenue,1,hamilton avenue,0
+La Guaira,1,la guaira,0
+La Guardia behind,1,la guardia behind,0
+La Guardia Houses,1,la guardia houses,0
+the La Salle Street Station,1,la salle street station,0
+Lorelei,1,lorelei,0
+Los,1,los,0
+Louisiana,1,louisiana,0
+the Lowell Fountain,1,lowell fountain,0
+Havergrass,1,havergrass,0
+Hawk Island,1,hawk island,0
+the “Heckscher Spur’—linking,1,heckscher spur linking,0
+the Hamilton Bridge,1,hamilton bridge,0
+the Hamptons,1,hamptons,0
+Harbor Hill,1,harbor hill,0
+Harriman State Park,1,harriman state park,0
+the Main Street,1,main street,0
+the Governor’s Mansion,1,governors mansion,0
+the Gowanus Canal,1,gowanus canal,0
+Gh,1,gh,0
+Glen Cove Road,1,glen cove road,0
+Goo Goo,1,goo goo,0
+Good Ground,1,good ground,0
+Hauppauge,1,hauppauge,0
+Havana Harbor,1,havana harbor,0
+the Links Country Club,1,links country club,0
+Manila,1,manila,0
+Marble Hill Valley,1,marble hill valley,0
+Marble House,1,marble house,0
+Malverne,1,malverne,0
+Manhasset,1,manhasset,0
+Manhattantown2,1,manhattantown2,0
+Governor Smith Houses,1,governor smith houses,0
+Lithuania,1,lithuania,0
+Little Neck Bay,1,little neck bay,0
+Little Rock,1,little rock,0
+Liverpool,1,liverpool,0
+Lillian Wald Houses,1,lillian wald houses,0
+the Lincoln Center for the Performing Arts,1,lincoln center for the performing arts,0
+Lindenhurst,1,lindenhurst,0
+Lindsay,1,lindsay,0
+Gravesend Bay,1,gravesend bay,0
+Grand,1,grand,0
+the Marshall Field Estate,1,marshall field estate,0
+the Marshall Fields,1,marshall fields,0
+Mary,1,mary,0
+McAneny,1,mcaneny,0
+Marine Stadium,1,marine stadium,0
+the Monte Carlo,1,monte carlo,0
+Fort Washington Park,1,fort washington park,0
+Forty-ninth Street,1,forty ninth street,0
+Forty-second and Forty-ninth,1,forty second and forty ninth,0
+Forty-sixth and Forty-seventh streets,1,forty sixth and forty seventh streets,0
+Forum,1,forum,0
+the Grand Boulevard,1,grand boulevard,0
+Grand Central and Cross Island,1,grand central and cross island,0
+Grand Island,1,grand island,0
+Meadows,1,meadows,0
+Meadows Park,1,meadows park,0
+Mediterranean,1,mediterranean,0
+Marseilles,1,marseilles,0
+Fourth Assembly District,1,fourth assembly district,0
+Fourth Wards,1,fourth wards,0
+Frankfurt am Main,1,frankfurt am main,0
+Fraunces Tavern,1,fraunces tavern,0
+Majestic Theater,1,majestic theater,0
+M4,1,m4,0
+MABSTOA,1,mabstoa,0
+Macombs Dam,1,macombs dam,0
+a Merchant Marine Academy,1,merchant marine academy,0
+McCarren,1,mccarren,0
+McCarren Park,1,mccarren park,0
+Meadowbrook Parkway,1,meadowbrook parkway,0
+Georgia,1,georgia,0
+Fresh Meadows Golf Course,1,fresh meadows golf course,0
+Front Street,1,front street,0
+Fulton Avenue,1,fulton avenue,0
+Fulton Street,1,fulton street,0
+a General Assembly Building,1,general assembly building,0
+MidManhattan,1,midmanhattan,0
+MidManhattan,1,mid manhattan,1
+Mill Basin,1,mill basin,0
+Fire Island Coast Guard,1,fire island coast guard,0
+the Fire Island Road,1,fire island road,0
+First Aid Station,1,first aid station,0
+Fishhooks,1,fishhooks,0
+the Genesee River,1,genesee river,0
+Genesee River Gorge,1,genesee river gorge,0
+the Genesee Valley,1,genesee valley,0
+the George Washington,1,george washington,0
+Montauk Point State Park,1,montauk point state park,0
+Montcalm,1,montcalm,0
+Midlands,1,midlands,0
+Flatbush Avenue,1,flatbush avenue,0
+the Flatiron Building,1,flatiron building,0
+Florence,1,florence,0
+Floyd Bennett Field,1,floyd bennett field,0
+the “Fiorello H. La Guardia Playground,1,fiorello h la guardia playground,0
+Monticello,1,monticello,0
+Moreland,1,moreland,0
+Morgan Country,1,morgan country,0
+Moriches,1,moriches,0
+the Mormon Pavilion,1,mormon pavilion,0
+Monaco,1,monaco,0
+The Montauk peninsula,1,montauk peninsula,0
+Montauk Point—160,1,montauk point 160,0
+Execution Rock,1,execution rock,0
+Fort Greene,1,fort greene,0
+Fort James,1,fort james,0
+Fort Stanton,1,fort stanton,0
+Fort Washington,1,fort washington,0
+Forest Hills,1,forest hills,0
+FLA,1,fla,0
+the Municipal Lodging Houses,1,municipal lodging houses,0
+Mount Sinai,1,mount sinai,0
+exUnited States,1,exunited states,0
+Fair Haven,1,fair haven,0
+Fairmount,1,fairmount,0
+Erie Canal,1,erie canal,0
+Erie County Park Commission,1,erie county park commission,0
+the Erie County Parkway,1,erie county parkway,0
+Excedra,1,excedra,0
+the Neva River,1,neva river,0
+New Delhi,1,new delhi,0
+the New Haven House,1,new haven house,0
+the Narrows Tube,1,narrows tube,0
+Nashville,1,nashville,0
+the Nassau Expressway,1,nassau expressway,0
+Nazareth,1,nazareth,0
+Negro,1,negro,0
+Mineola,1,mineola,0
+Minneapolis,1,minneapolis,0
+Mitchell-Lama,1,mitchell lama,0
+Miami Airport,1,miami airport,0
+Miami Beach,1,miami beach,0
+Michigan,1,michigan,0
+the Middle West,1,middle west,0
+Neighborhood,1,neighborhood,0
+Fifteenth Street,1,fifteenth street,0
+Fifty-fourth Street,1,fifty fourth street,0
+Fifty-ninth and Sixtieth streets,1,fifty ninth and sixtieth streets,0
+Finn Town,1,finn town,0
+Federal Pavilion,1,federal pavilion,0
+Federal Science Pavilion,1,federal science pavilion,0
+Fenway,1,fenway,0
+Ferry Point,1,ferry point,0
+the New York Municipal Building,1,new york municipal building,0
+Eastern Boulevard,1,eastern boulevard,0
+Eatons Neck,1,eatons neck,0
+Ebbets Field,1,ebbets field,0
+"East Side,",1,east side,0
+East Side LIRR,1,east side lirr,0
+East Sixty-third Street,1,east sixty third street,0
+the East Village,1,east village,0
+Niagara-Hudson,1,niagara hudson,0
+the Niagara Riverfront,1,niagara riverfront,0
+the Niagara State Reservation,1,niagara state reservation,0
+Ninety-fourth Street,1,ninety fourth street,0
+Newfoundland,1,newfoundland,0
+Newport,1,newport,0
+Newtown Creek,1,newtown creek,0
+the Niagara gorge,1,niagara gorge,0
+Murray’s Wharf,1,murrays wharf,0
+the Museum of Natural History,1,museum of natural history,0
+Mosholu,1,mosholu,0
+the Mosholu Parkway,1,mosholu parkway,0
+Mount Eden,1,mount eden,0
+Mount Hope,1,mount hope,0
+Mount Morris,1,mount morris,0
+Mount Morris Park,1,mount morris park,0
+Oyster Bay Township,1,oyster bay township,0
+P.S.,1,p s,0
+the Pacific Coast,1,pacific coast,0
+Pakistan,1,pakistan,0
+Oriskany,1,oriskany,0
+Orton,1,orton,0
+Ostia,1,ostia,0
+Outerbridge,1,outerbridge,0
+the North Country,1,north country,0
+the North Meadow,1,north meadow,0
+Ninety-sixth Street,1,ninety sixth street,0
+Ninety-third Street,1,ninety third street,0
+No. 1 West 67th Street,1,no 1 west 67th street,0
+No. 261,1,no 261,0
+No. 9,1,no 9,0
+"Oyster Bay,2",1,oyster bay 2,0
+New York County,1,new york county,0
+New York—“For,1,new york for,0
+a New York Merchant Marine Academy,1,new york merchant marine academy,0
+Nova Scotia,1,nova scotia,0
+Oceanside,1,oceanside,0
+Northern Frontier,1,northern frontier,0
+the Nostrand Avenue Subway,1,nostrand avenue subway,0
+Normannia,1,normannia,0
+Ferry Point Park,1,ferry point park,0
+a “Ferry PointWhitestone Bridge,1,ferry pointwhitestone bridge,0
+New York Receiving the Tribute of the Nations,1,new york receiving the tribute of the nations,0
+the New York Thruway,1,new york thruway,0
+New York Times,1,new york times,0
+New Yorker,1,new yorker,0
+Newark,1,newark,0
+the New York Botanical Garden,1,new york botanical garden,0
+Onondaga County,1,onondaga county,0
+Ore Pit,1,ore pit,0
+Orient,1,orient,0
+Orient Beach,1,orient beach,0
+Oklahoma,1,oklahoma,0
+the Old Curmudgeon,1,old curmudgeon,0
+the Old West,1,old west,0
+the Old World,1,old world,0
+the Empire State Club,1,empire state club,0
+Englewood,1,englewood,0
+Equitable,1,equitable,0
+the Eighty-sixth Street Transverse Road,1,eighty sixth street transverse road,0
+El Mundo,1,el mundo,0
+Eleventh,1,eleventh,0
+Eastern,1,eastern,0
+Oneida County,1,oneida county,0
+the Delacorte Amphitheater,1,delacorte amphitheater,0
+Delancey,1,delancey,0
+Delaware Avenue,1,delaware avenue,0
+the Delaware River,1,delaware river,0
+Delmonico,1,delmonico,0
+Delphi,1,delphi,0
+Ellis Island,1,ellis island,0
+Elsmere Gardens,1,elsmere gardens,0
+Outerbridge Crossing,1,outerbridge crossing,0
+Owl’s Head,1,owls head,0
+Owl’s Head Sewage Disposal Plant,1,owls head sewage disposal plant,0
+District Ten’s,1,district ten,0
+Dominican Republic,1,dominican republic,0
+the Domitian Way,1,domitian way,0
+Dorado Beach,1,dorado beach,0
+DeKalb Avenue,1,dekalb avenue,0
+Duluth,1,duluth,0
+Dutchess,1,dutchess,0
+Devil’s Island,1,devils island,0
+Park Avenue,1,park avenue,0
+the “Park Avenue of the,1,park avenue of the,0
+Park Department,1,park department,0
+Park Row,1,park row,0
+Parks,1,parks,0
+Crocheron,1,crocheron,0
+Dwight Hall,1,dwight hall,0
+the East 160’s,1,east 160,0
+the East Point House,1,east point house,0
+Downing Stadium,1,downing stadium,0
+the Downtown Athletic Club,1,downtown athletic club,0
+the Dreier-Offerman Playground,1,dreier offerman playground,0
+Duane Street,1,duane street,0
+Pearl and Broad,1,pearl and broad,0
+Pelham Bay,1,pelham bay,0
+the Panama Canal,1,panama canal,0
+the Cross County Parkway,1,cross county parkway,0
+Cross Island and,1,cross island and,0
+CrossBronx,1,crossbronx,0
+Cowanus,1,cowanus,0
+the Cowanus Parkway,1,cowanus parkway,0
+Oliver,1,oliver,0
+Penn Central,1,penn central,0
+Penn Station,1,penn station,0
+a Philharmonic Hall,1,philharmonic hall,0
+Phoenix,1,phoenix,0
+Parkway,1,parkway,0
+Parkway Village,1,parkway village,0
+Pearl,1,pearl,0
+Crotona Avenue,1,crotona avenue,0
+Cross County,1,cross county,0
+Port Washington,1,port washington,0
+Pratt,1,pratt,0
+the Press Building,1,press building,0
+a Prospect and Cross-,1,prospect and cross,0
+Prospect Expressway,1,prospect expressway,0
+Prospect Expressway,1,prospect expressway,1
+Pincian Hill,1,pincian hill,0
+Columbia,1,columbia,0
+De Forest,1,de forest,0
+the De Witt Clinton Hotel,1,de witt clinton hotel,0
+Deegan,1,deegan,0
+the Deep South,1,deep south,0
+“Deer Range State Park,1,deer range state park,0
+Croton,1,croton,0
+Crotona,1,crotona,0
+Concord Village,1,concord village,0
+the Concourse Plaza,1,concourse plaza,0
+Conduit Boulevard,1,conduit boulevard,0
+Cologne,1,cologne,0
+Colombia,1,colombia,0
+Colonial,1,colonial,0
+Colonial Park Houses,1,colonial park houses,0
+the Colonial Park Pool,1,colonial park pool,0
+Pale,1,pale,0
+Palisades Park,1,palisades park,0
+Palma,1,palma,0
+Panama,1,panama,0
+QueensMidtown,1,queensmidtown,0
+QueensMidtown Expressway,1,queensmidtown expressway,0
+the Rainbow Room,1,rainbow room,0
+Port of London Authority,1,port of london authority,0
+Saranac,1,saranac,0
+Rye,1,rye,0
+Sagamore Hill,1,sagamore hill,0
+Sagtikos,1,sagtikos,0
+San Antonio,1,san antonio,0
+San Juan,1,san juan,0
+City Club,1,city club,0
+the City Hall Press Room,1,city hall press room,0
+Raubritter,1,raubritter,0
+Rector Street,1,rector street,0
+Renown,1,renown,0
+Rensselaer,1,rensselaer,0
+Sands,1,sands,0
+the Sands Point Lighthouse,1,sands point lighthouse,0
+Santa Fe,1,santa fe,0
+Sara Delano Roosevelt Park,1,sara delano roosevelt park,0
+Riverton,1,riverton,0
+Rheims Cathedral,1,rheims cathedral,0
+Rhineland,1,rhineland,0
+Rhinelander,1,rhinelander,0
+Richmond County,1,richmond county,0
+the Richmond Parkway,1,richmond parkway,0
+Ridgewood-Maspeth,1,ridgewood maspeth,0
+the Randall’s Island Stadium,1,randalls island stadium,0
+Pittsburgh,1,pittsburgh,0
+Poland,1,poland,0
+the Polo Grounds,1,polo grounds,0
+Port,1,port,0
+Roaring Brook,1,roaring brook,0
+Rockaway Beach,1,rockaway beach,0
+Riker’s Island,1,rikers island,0
+River Parkway,1,river parkway,0
+Rockies,1,rockies,0
+Seventy-sixth Street,1,seventy sixth street,0
+Seventyninth,1,seventyninth,0
+Seventyninth Street,1,seventyninth street,0
+Seventysecond,1,seventysecond,0
+Seventysecond Street,1,seventysecond street,0
+Seville,1,seville,0
+Sheep Meadow,1,sheep meadow,0
+Coogan’s Bluff,1,coogans bluff,0
+Columbus Avenue,1,columbus avenue,0
+Roslyn Village,1,roslyn village,0
+Rotunda,1,rotunda,0
+Route 25-A,1,route 25 a,0
+the Royal Road,1,royal road,0
+Rudd Pond,1,rudd pond,0
+the Rockaway Peninsula,1,rockaway peninsula,0
+Corona Pool,1,corona pool,0
+County Causeway,1,county causeway,0
+County Cork,1,county cork,0
+The Coney Island Aquarium,1,coney island aquarium,0
+Congress Street Expressway,1,congress street expressway,0
+Connetquot,1,connetquot,0
+Connetquot State Park,1,connetquot state park,0
+Convention Hall,1,convention hall,0
+the City Hospital for the Feeble-Minded and Tubercular,1,city hospital for the feeble minded and tubercular,0
+ChrystieForsyth,1,chrystieforsyth,0
+ChrystieForsyth park,1,chrystieforsyth park,0
+ChrystieForsyth Street,1,chrystieforsyth street,0
+a Churchill Pavilion,1,churchill pavilion,0
+Circle,1,circle,0
+CoOp City,1,coop city,0
+Corlears Hook Houses,1,corlears hook houses,0
+the Saratoga Battlefield,1,saratoga battlefield,0
+Saratoga Springs,1,saratoga springs,0
+Saturns,1,saturns,0
+Saw Mill,1,saw mill,0
+Saw Mill River,1,saw mill river,0
+Scarsdale,1,scarsdale,0
+a Soundview Park,1,soundview park,0
+South Broad Street,1,south broad street,0
+Coconut Grove,1,coconut grove,0
+Coliseum Title I,1,coliseum title i,0
+Clason Point,1,clason point,0
+Clearview,1,clearview,0
+Clearview,1,clearview expressway,1
+the Schuylkill River,1,schuylkill river,0
+Sea-Beauty,1,sea beauty,0
+The Sea-Ef,1,sea ef,0
+Second Avenue El,1,second avenue el,0
+Cedar,1,cedar,0
+Cedar Island Beach,1,cedar island beach,0
+Centerport,1,centerport,0
+Central,1,central,0
+Central and Prospect Park,1,central and prospect park,0
+Central Green,1,central green,0
+Clove Lakes,1,clove lakes,0
+a “Clove Lakes Expressway,1,clove lakes expressway,0
+Seventeenth Street,1,seventeenth street,0
+Seventh Avenue,1,seventh avenue,0
+the Seventh Regiment Memorial,1,seventh regiment memorial,0
+Seventieth Street,1,seventieth street,0
+the Seventy-ninth Street GradeElimination Structure,1,seventy ninth street gradeelimination structure,0
+the Chamber of Commerce Building,1,chamber of commerce building,0
+Chambers and Lafayette streets,1,chambers and lafayette streets,0
+Cave of Winds,1,cave of winds,0
+the Sprain Brook Parkway,1,sprain brook parkway,0
+Spuyten Duyvil Bridge,1,spuyten duyvil bridge,0
+Spy Island,1,spy island,0
+St. George,1,st george,0
+Canberra,1,canberra,0
+the Captree Basin,1,captree basin,0
+Captree Causeway,1,captree causeway,0
+Cafe des Artistes,1,cafe des artistes,0
+Shore,1,shore,0
+Shore Parkway,1,shore parkway,0
+St. Helena,1,st helena,0
+the St. James Parish House,1,st james parish house,0
+St. Patrick’s Cathedral,1,st patricks cathedral,0
+the St. Regis,1,st regis,0
+Spokane,1,spokane,0
+Sprain Brook,1,sprain brook,0
+the Singer Bowl,1,singer bowl,0
+Sixth,1,sixth,0
+Sixty-eighth Street,1,sixty eighth street,0
+the Sixty-fifth Street Transverse Road,1,sixty fifth street transverse road,0
+Shelter Cottage,1,shelter cottage,0
+the Shinnecock Hills,1,shinnecock hills,0
+the Ship Canal,1,ship canal,0
+Shora-Kap-Kock?4.,1,shora kap kock 4,0
+South Brooklyn,1,south brooklyn,0
+South Brooklyn,1,brooklyn,1
+Sixty-seventh and Sixty-eighth,1,sixty seventh and sixty eighth,0
+Sixtyfourth Street,1,sixtyfourth street,0
+Smith,1,smith,0
+the Soldiers’ and Sailors’ Monument,1,soldiers and sailors monument,0
+Shorefront Drive,1,shorefront drive,0
+Siena,1,siena,0
+Sing Sing,1,sing sing,0
+Southdowns,1,southdowns,0
+Southern,1,southern,0
+Sunset Park’—the,1,sunset park the,0
+Surrogate Delehanty,1,surrogate delehanty,0
+Sutton Place,1,sutton place,0
+Switzerland,1,switzerland,0
+Tacoma,1,tacoma,0
+Sugar,1,sugar,0
+Cherry Hill,1,cherry hill,0
+Chesapeake,1,chesapeake,0
+"The Southern State Parkway—4,000,000 cars",1,southern state parkway 4 000 000 cars,0
+the Southside Sportsman’s Club,1,southside sportsmans club,0
+Spires,1,spires,0
+South Ferry,1,south ferry,0
+South Street,1,south street,0
+Southampton,1,southampton,0
+Christendom,1,christendom,0
+the Chrysler Building,1,chrysler building,0
+The “Chrystie-Forsyth Development,1,chrystie forsyth development,0
+Champeen Park,1,champeen park,0
+Chattanooga,1,chattanooga,0
+the Chelsea District,1,chelsea district,0
+Chemung County,1,chemung county,0
+Chenonceaux,1,chenonceaux,0
+Cairo,1,cairo,0
+Cambridge,1,cambridge,0
+Campobello,1,campobello,0
+Canada,1,canada,0
+Chile,1,chile,0
+the China Theater,1,china theater,0
+Chisholm,1,chisholm,0
+Chittenango Falls,1,chittenango falls,0
+a “State Mall,1,state mall,0
+the State Office Building,1,state office building,0
+State Park,1,state park,0
+Thacher State Park,1,thacher state park,0
+Thames,1,thames,0
+Thayer State Park,1,thayer state park,0
+the Third Avenue Bridge,1,third avenue bridge,0
+Temple EmanuEl,1,temple emanuel,0
+Carl Schurz,1,carl schurz,0
+Carl Schurz Park,1,carl schurz park,0
+Cascine,1,cascine,0
+Canal,1,canal,0
+the Straight Gate,1,straight gate,0
+a Sudanese Pavilion,1,sudanese pavilion,0
+State,1,state,0
+the State Chamber of Commerce Building,1,state chamber of commerce building,0
+Brookhaven,1,brookhaven,0
+Brookhaven Park,1,brookhaven park,0
+Castle,1,castle,0
+Castle William,1,castle william,0
+the Cathedral at Chartres,1,cathedral at chartres,0
+Caumsett State Park,1,caumsett state park,0
+a “Captree Causeway”—a,1,captree causeway a,0
+Captree Island,1,captree island,0
+Sulzer,1,sulzer,0
+a “Sunken Meadow State Parkway,1,sunken meadow state parkway,0
+the Sunnyside Yards,1,sunnyside yards,0
+Staten,1,staten,0
+BrooklynBattery,1,brooklynbattery,0
+the BrooklynBattery Bridge,1,brooklynbattery bridge,0
+the BrooklynBattery Tunnel,1,brooklynbattery tunnel,0
+Bronxville,1,bronxville,0
+Broome Street,1,broome street,0
+The Brown Derby,1,brown derby,0
+Bruére City,1,bru re city,0
+Tavernon-the-Green,1,tavernon the green,0
+Teaneck,1,teaneck,0
+Teapot Dome,1,teapot dome,0
+Temple Emanu,1,temple emanu,0
+Temple Emanu-El,1,temple emanu el,0
+Bleeck’s Artists and Writers Bar,1,bleecks artists and writers bar,0
+Blois,1,blois,0
+the Blue Room,1,blue room,0
+BMT Elevated Line,1,bmt elevated line,0
+Burlingham,1,burlingham,0
+Bushwick,1,bushwick,0
+the Bushwick Expressway,1,bushwick expressway,0
+BrooklynQueens,1,brooklynqueens,0
+Bob,1,bob,0
+Bohola,1,bohola,0
+Bois de Boulogne,1,bois de boulogne,0
+Boonville Gorge,1,boonville gorge,0
+borough,1,borough,0
+B’klyn,1,bklyn,0
+the Black and Gold Room,1,black and gold room,0
+the Black Ball Line,1,black ball line,0
+the Temple of the Sun,1,temple of the sun,0
+Temple Street,1,temple street,0
+Tempo,1,tempo,0
+the Ten Eyck Hotel,1,ten eyck hotel,0
+Tennessee,1,tennessee,0
+Tenth,1,tenth,0
+TAVERN PARK,1,tavern park,0
+Boardwalk Restaurant,1,boardwalk restaurant,0
+this Taconic State Park,1,this taconic state park,0
+United Nations,1,united nations,0
+a United Nations Building,1,united nations building,0
+University Heights,1,university heights,0
+U.S.S.,1,u s s,0
+Ullmer Park Veterans Emergency Houses,1,ullmer park veterans emergency houses,0
+Ulster,1,ulster,0
+the UN Building,1,un building,0
+Tongue Mountain,1,tongue mountain,0
+threeborough,1,threeborough,0
+Tiber,1,tiber,0
+The Tiffany Estate,1,tiffany estate,0
+the Third Floor,1,third floor,0
+Thirty-ninth Street,1,thirty ninth street,0
+Thirty-seventh Street,1,thirty seventh street,0
+Thirtyninth,1,thirtyninth,0
+trans-Hudson tubes,1,trans hudson tubes,0
+TransManhattan Expressway,1,transmanhattan expressway,0
+the Transverse Road,1,transverse road,0
+the Timber Point Club,1,timber point club,0
+Tobay,1,tobay,0
+Tobay Beach,1,tobay beach,0
+Tokyo,1,tokyo,0
+Tompkins Square,1,tompkins square,0
+Tallahassee,1,tallahassee,0
+Tavern-on-the-Green s,1,tavern on the green s,0
+Tavern-onthe-Green,1,tavern onthe green,0
+Toonerville Trolley”,1,toonerville trolley,0
+Topeka,1,topeka,0
+the Town of Babylon,1,babylon,0
+Trans-,1,trans,0
+trans-Hudson,1,trans hudson,0
+the Tweed Ring,1,tweed ring,0
+Twenty-third Street,1,twenty third street,0
+Tremont Avenue,1,tremont avenue,0
+the “Tremont Depot,1,tremont depot,0
+Trenton,1,trenton,0
+VerrazanoNarrows Bridge,1,verrazanonarrows bridge,0
+VerrazanoNarrows Bridge,1,verrazano narrows bridge,1
+the Veterans Administration Hospital,1,veterans administration hospital,0
+the Veterans Memorial Highway,1,veterans memorial highway,0
+Broad,1,broad,0
+the Borough of,1,borough of,0
+the Borough of Churches,1,churches,0
+Boulder Dam,1,boulder dam,0
+Brasilia,1,brasilia,0
+Brazil,1,brazil,0
+Boardwalk,1,boardwalk,0
+the Tweed Courthouse,1,tweed courthouse,0
+Bellevue South,1,bellevue south,0
+the Bay Ridge Approach,1,bay ridge approach,0
+Bayside,1,bayside,0
+the Bear Mountain Bridge,1,bear mountain bridge,0
+Bed-Stuy”—the,1,bed stuy the,0
+Bridge,1,bridge,0
+Bridgeport,1,bridgeport,0
+the British Commonwealth,1,british commonwealth,0
+UN headquarters,1,un headquarters,0
+UN headquarters,1,united nations headquarters,1
+Union,1,union,0
+Union Square,1,union square,0
+Beekman Street,1,beekman street,0
+The Belgian Village,1,belgian village,0
+Belgium,1,belgium,0
+Bella,1,bella,0
+Bellevue Medical Center,1,bellevue medical center,0
+Vanderbilt Hall,1,vanderbilt hall,0
+Upper New York Bay,1,upper new york bay,0
+Upstate New York,1,upstate new york,0
+Washington Heights,1,washington heights,0
+Washington (not,1,washington not,0
+Washington Square Park,1,washington square park,0
+Washington Square Southeast,1,washington square southeast,0
+Washington Street,1,washington street,0
+Berkshire,1,berkshire,0
+Berlin,1,berlin,0
+Bethlehem,1,bethlehem,0
+Bethpage State Parkway,1,bethpage state parkway,0
+the “Belt System,1,belt system,0
+Bensonhurst,1,bensonhurst,0
+a “Bergen County Expressway,1,bergen county expressway,0
+Vanderbilt Avenue,1,vanderbilt avenue,0
+Babylon Town Hall,1,babylon town hall,0
+Bahamas,1,bahamas,0
+Baldwin,1,baldwin,0
+August Belmont Estate,1,august belmont estate,0
+August Belmont Mansion,1,august belmont mansion,0
+Austin,1,austin,0
+Austria,1,austria,0
+Azay-le-Rideau,1,azay le rideau,0
+the Via Appia,1,via appia,0
+Via Triumphalis,1,via triumphalis,0
+Viaduct,1,viaduct,0
+Village,1,village,0
+the Vincent Building,1,vincent building,0
+Venetian Causeway,1,venetian causeway,0
+Verrazano-Narrows,1,verrazano narrows,0
+the Valley Stream Park’s,1,valley stream park,0
+"the 1,500-mile Royal Road of Persia",1,1 500 mile royal road of persia,0
+175th,1,175th,0
+176th,1,176th,0
+178th Street,1,178th street,0
+17th Street,1,17th street,0
+180th Street,1,180th street,0
+181st Street,1,181st street,0
+Whidock Avenue,1,whidock avenue,0
+the World Trade Center,1,world trade center,0
+192nd Street.24,1,192nd street 24,0
+193rd Street,1,193rd street,0
+239th Street,1,239th street,0
+23rd Street,1,23rd street,0
+249th Street,1,249th street,0
+253rd Street,1,253rd street,0
+263rd Street,1,263rd street,0
+the Yale Club,1,yale club,0
+Yalta,1,yalta,0
+Yorkville,1,yorkville,0
+Young’s Pier,1,youngs pier,0
+146th Street-148th Street,1,146th street 148th street,0
+the Williamsburg Bridge Plaza,1,williamsburg bridge plaza,0
+Woodmere,1,woodmere,0
+Woodrow Wilson Houses,1,woodrow wilson houses,0
+Wantagh State,1,wantagh state,0
+War Memorial Playgrounds,1,war memorial playgrounds,0
+VIRGIN,1,virgin,0
+the Virgin Islands National Park,1,virgin islands national park,0
+Wading River,1,wading river,0
+Waldorf,1,waldorf,0
+the Waldorf-Astoria Hotel,1,waldorf astoria hotel,0
+World War Memorial Arch,1,world war memorial arch,0
+India,1,india,0
+the Indonesian Pavilion,1,indonesian pavilion,0
+the Interborough and Grand Central,1,interborough and grand central,0
+Keys,1,keys,0
+Kiev,1,kiev,0
+Kills,1,kills,0
+the Kismet Temple,1,kismet temple,0
+Knickerbocker,1,knickerbocker,0
+Abraham Lincoln,1,abraham lincoln,0
+Abraham Lincoln Houses,1,abraham lincoln houses,0
+the Administration Building,1,administration building,0
+Akron,1,akron,0
+the Iron Curtain,1,iron curtain,0
+IRT Rushing,1,irt rushing,0
+IRT subway,1,irt subway,0
+IND,1,ind,0
+the White Plains El,1,white plains el,0
+the Whitehall Building,1,whitehall building,0
+Whitehall Ferry,1,whitehall ferry,0
+Alcatraz,1,alcatraz,0
+Alcatraz Island,1,alcatraz island,0
+the Alexander Hamilton,1,alexander hamilton,0
+All New Jersey,1,all new jersey,0
+all New York,1,all new york,0
+White,1,white,0
+a “West Shore,1,west shore,0
+Westbury,1,westbury,0
+West 100th Street,1,west 100th street,0
+wierfering,1,wierfering,0
+Wildwood State Park,1,wildwood state park,0
+the Williamsburg Bridge,1,williamsburg bridge,0
+White Hall,1,white hall,0
